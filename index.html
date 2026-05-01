@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rs. 98 Design | Premium & Accessible Design</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Tailwind Configuration for Branding -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            900: '#1e3a8a',
+                            accent: '#f97316' // Vibrant Orange for accents
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Utilities */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #2563eb, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .blob-bg {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation Header -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-600 to-brand-accent flex items-center justify-center text-white font-bold text-xl">
+                        98
+                    </div>
+                    <span class="font-bold text-2xl tracking-tight text-slate-900">Rs. 98 <span class="text-brand-600">Design</span></span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">About Us</a>
+                    <a href="#services" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Services</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-slate-900 text-white rounded-full font-medium hover:bg-brand-600 transition-colors shadow-sm">
+                        Get a Quote
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-brand-600 focus:outline-none p-2" aria-label="Toggle menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-slate-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1 flex flex-col">
+                <a href="#home" class="mobile-link block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 rounded-md">Home</a>
+                <a href="#about" class="mobile-link block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 rounded-md">About Us</a>
+                <a href="#services" class="mobile-link block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 rounded-md">Services</a>
+                <a href="#contact" class="mobile-link block px-3 py-3 mt-4 text-center text-base font-medium bg-brand-600 text-white rounded-md shadow-sm">Get a Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Decorative Background Blobs -->
+        <div class="blob-bg bg-brand-500 w-96 h-96 rounded-full top-0 left-[-10%]"></div>
+        <div class="blob-bg bg-brand-accent w-80 h-80 rounded-full bottom-0 right-[-5%]"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-600 text-sm font-semibold mb-6">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-600"></span>
+                </span>
+                Now accepting new projects
+            </div>
+            
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 mb-6 max-w-4xl mx-auto leading-tight">
+                Premium Design. <br />
+                <span class="text-gradient">Accessible Prices.</span>
+            </h1>
+            
+            <p class="mt-4 text-xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Elevate your brand's digital presence without breaking the bank. At Rs. 98 Design, we deliver stunning, high-converting websites and brand identities.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="px-8 py-4 bg-brand-600 text-white rounded-full font-semibold text-lg hover:bg-brand-900 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+                    Explore Services
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-white text-slate-700 border border-slate-200 rounded-full font-semibold text-lg hover:border-slate-300 hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
+                    Let's Talk <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                
+                <!-- Image/Graphic Side -->
+                <div class="w-full lg:w-1/2 relative">
+                    <div class="aspect-square rounded-3xl bg-slate-100 overflow-hidden relative group">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Web Design Workspace" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlMmU4ZjAiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiM2NDc0OGIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIuM2VtIj5Xb3Jrc3BhY2UgSW1hZ2U8L3RleHQ+PC9zdmc+'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent"></div>
+                    </div>
+                    <!-- Floating Stats Card -->
+                    <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-brand-50 rounded-full flex items-center justify-center text-brand-600">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-slate-900">150+</p>
+                                <p class="text-sm text-slate-500 font-medium">Projects Delivered</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Side -->
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-3">About Us</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">We build digital experiences that matter.</h3>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        The name <strong>Rs. 98 Design</strong> was born from a simple philosophy: exceptional, agency-quality design shouldn't be a luxury reserved only for massive corporations. 
+                    </p>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Based in the heart of innovation, our team of passionate creatives and developers work tirelessly to bridge the gap between world-class aesthetics and realistic budgets. We focus on what truly matters: clean code, intuitive user experiences, and striking visuals that tell your unique story.
+                    </p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center text-brand-600">
+                                <i data-lucide="check" class="w-4 h-4"></i>
+                            </div>
+                            Modern, Responsive Web Development
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center text-brand-600">
+                                <i data-lucide="check" class="w-4 h-4"></i>
+                            </div>
+                            User-Centric UI/UX Design
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center text-brand-600">
+                                <i data-lucide="check" class="w-4 h-4"></i>
+                            </div>
+                            Compelling Brand Identity & Logos
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-3">Our Expertise</h2>
+                <h3 class="text-4xl font-bold text-slate-900 mb-6">Services tailored to grow your business.</h3>
+                <p class="text-lg text-slate-600">We offer a comprehensive suite of digital services designed to take your brand from concept to launch and beyond.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i data-lucide="layout" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Web Design & Dev</h4>
+                    <p class="text-slate-600 leading-relaxed">Custom, lightning-fast websites built with modern technologies. Fully responsive and optimized for conversions.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-orange-50 rounded-xl flex items-center justify-center text-orange-500 mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors">
+                        <i data-lucide="pen-tool" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Brand Identity</h4>
+                    <p class="text-slate-600 leading-relaxed">Stand out from the crowd with memorable logos, striking color palettes, and comprehensive brand guidelines.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-500 mb-6 group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+                        <i data-lucide="smartphone" class="w-7 h-7"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">UI/UX Design</h4>
+                    <p class="text-slate-600 leading-relaxed">Intuitive interfaces designed with the user in mind. We create seamless journeys that keep your customers engaged.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="py-20 relative overflow-hidden bg-slate-900 text-white">
+        <div class="absolute inset-0 bg-brand-900/50 mix-blend-multiply"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 text-white">Ready to start your next big project?</h2>
+            <p class="text-xl text-slate-300 mb-10">Let's collaborate to build something extraordinary together. Affordable pricing, premium quality.</p>
+            <a href="#contact" class="inline-flex items-center gap-2 px-8 py-4 bg-brand-500 text-white rounded-full font-semibold text-lg hover:bg-brand-400 transition-colors shadow-lg">
+                Get Your Free Proposal <i data-lucide="rocket" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Section -->
+    <footer id="contact" class="bg-slate-950 pt-20 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                
+                <!-- Brand Col -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 rounded bg-gradient-to-br from-brand-500 to-brand-accent flex items-center justify-center text-white font-bold text-sm">
+                            98
+                        </div>
+                        <span class="font-bold text-xl tracking-tight text-white">Rs. 98 Design</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        Premium digital design and development services. Making world-class aesthetics accessible to businesses of all sizes.
+                    </p>
+                    <!-- Social Links -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-brand-500 hover:text-white transition-all">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-brand-500 hover:text-white transition-all">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-brand-500 hover:text-white transition-all">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Col -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#home" class="text-slate-400 hover:text-brand-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-slate-400 hover:text-brand-400 transition-colors">About Us</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-brand-400 transition-colors">Our Services</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-brand-400 transition-colors">Portfolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Col -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-6">Services</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-slate-400 hover:text-brand-400 transition-colors">Web Development</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-brand-400 transition-colors">UI/UX Design</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-brand-400 transition-colors">Brand Identity</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-brand-400 transition-colors">SEO Optimization</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Col -->
+                <div>
+                    <h4 class="text-white font-semibold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-brand-500 mt-1 flex-shrink-0"></i>
+                            <span>123 Innovation Drive,<br />Colombo 00300,<br />Sri Lanka</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 text-brand-500 flex-shrink-0"></i>
+                            <a href="tel:+94112345678" class="hover:text-white transition-colors">+94 11 234 5678</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-5 h-5 text-brand-500 flex-shrink-0"></i>
+                            <a href="mailto:hello@rs98design.com" class="hover:text-white transition-colors">hello@rs98design.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm">
+                    &copy; <span id="year"></span> Rs. 98 Design. All rights reserved.
+                </p>
+                <div class="flex gap-6 text-sm">
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set Current Year in Footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        let isMenuOpen = false;
+
+        function toggleMenu() {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                // Change icon to 'X'
+                mobileMenuBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+            } else {
+                mobileMenu.classList.add('hidden');
+                // Change icon back to menu
+                mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+            }
+            lucide.createIcons(); // Re-initialize new icons
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if(isMenuOpen) toggleMenu();
+            });
+        });
+
+        // Navbar Scroll Effect (Add shadow and background adjustment on scroll)
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-sm', 'border-slate-200');
+                navbar.classList.remove('border-transparent');
+            } else {
+                navbar.classList.remove('shadow-sm', 'border-slate-200');
+                navbar.classList.add('border-transparent');
+            }
+        });
+    </script>
+</body>
+</html>
